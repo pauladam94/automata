@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["automata", "wasm_macro", "wasm_layer"]
